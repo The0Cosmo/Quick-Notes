@@ -1,0 +1,20 @@
+Publishing notes
+
+Keep private:
+- full source code
+- internal sync logic
+- local development files
+- IDE folders
+- build output and caches
+- personal email addresses if you do not want them public
+- direct cloud storage links if you do not want them indexed
+- app identifiers and any values tied to store/deployment workflow
+
+Safe to publish:
+- app name
+- maker name
+- icon
+- screenshots or mockups
+- demo video
+- short feature list
+- high-level roadmap
